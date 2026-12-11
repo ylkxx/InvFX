@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.invfx.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractContainerScreenAccessor",
+		"GuiGraphicsExtractorMixin",
+		"ScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

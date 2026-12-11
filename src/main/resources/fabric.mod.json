@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "invfx",
+	"version": "${version}",
+	"name": "InvFX",
+	"description": "Custom inventory and container UI: image / GIF / video backgrounds, translucent windows that keep the vanilla slot grid, a system-audio equalizer and Spotify now-playing (cover background + controls).",
+	"authors": [
+		"Maksym Horobets"
+	],
+	"license": "MIT",
+	"icon": "assets/invfx/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.invfx.InvFxClient"
+		]
+	},
+	"mixins": [
+		"invfx.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"contact": {
+		"sources": "https://github.com/ylkxx/InvFX",
+		"issues": "https://github.com/ylkxx/InvFX/issues"
+	}
+}
